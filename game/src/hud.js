@@ -36,7 +36,7 @@ export function drawTitle(ctx, best, unlockedFeats, time) {
   ctx.font = '18px monospace';
   ctx.fillText('You are Emberwing, a lantern moth guarding the night river.', CANVAS_W / 2, 340);
   ctx.fillText('Ride the glowing tide lanes: they pay +10 score every second.', CANVAS_W / 2, 368);
-  ctx.fillText('Graze fiends, gather light motes, chain your combo to x8.', CANVAS_W / 2, 396);
+  ctx.fillText('Skim past fiends, scoop up light motes, and ride your combo to x8.', CANVAS_W / 2, 396);
   ctx.fillText('Arrows / WASD to fly  ·  mouse to aim  ·  SPACE or CLICK to dash', CANVAS_W / 2, 432);
   ctx.fillText('Shoot is automatic  ·  M mute  ·  R restart', CANVAS_W / 2, 460);
   ctx.fillStyle = '#fde047';
